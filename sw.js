@@ -1,5 +1,5 @@
 /* LinguaFlow service worker. Bump VERSION whenever any app file changes. */
-const VERSION='v6',CACHE='linguaflow-'+VERSION;
+const VERSION='v7',CACHE='linguaflow-'+VERSION;
 const SHELL=['./','./index.html','./styles.css','./app.js','./cloud.js','./firebase-config.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 self.addEventListener('install',e=>{
   /* tolerant precache: one missing file must not break installation */
